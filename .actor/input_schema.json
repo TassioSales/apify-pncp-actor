@@ -1,0 +1,58 @@
+{
+  "title": "Brazil PNCP Public Tenders Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "daysBack": {
+      "title": "Days Back",
+      "type": "integer",
+      "description": "Number of recent days to query from PNCP (1 to 14).",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 14
+    },
+    "maxPagesPerDay": {
+      "title": "Max Pages Per Day (per modality)",
+      "type": "integer",
+      "description": "Maximum number of API pages (50 tenders/page) per modality per day.",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "ufFilter": {
+      "title": "State Filter (UF)",
+      "type": "array",
+      "description": "Optional list of Brazilian state codes to include (e.g. [\"DF\", \"SP\", \"RJ\"]). Leave empty for all of Brazil.",
+      "editor": "stringList",
+      "default": []
+    },
+    "keywords": {
+      "title": "Keyword Filter",
+      "type": "array",
+      "description": "Optional keywords to filter tender descriptions (case-insensitive). Leave empty to return all tenders.",
+      "editor": "stringList",
+      "default": []
+    },
+    "categories": {
+      "title": "Sector Categories",
+      "type": "array",
+      "description": "Optional sector categories to include (e.g. [\"TI & Software\", \"Dados & IA\", \"Infraestrutura & Redes\"]). Leave empty for all sectors.",
+      "editor": "stringList",
+      "default": []
+    },
+    "minValueBRL": {
+      "title": "Minimum Estimated Value (BRL)",
+      "type": "number",
+      "description": "Filter tenders with estimated value greater than or equal to this amount in BRL.",
+      "default": 0
+    },
+    "maxItems": {
+      "title": "Maximum Items",
+      "type": "integer",
+      "description": "Maximum total tenders to push to the dataset.",
+      "default": 200,
+      "minimum": 1,
+      "maximum": 5000
+    }
+  }
+}

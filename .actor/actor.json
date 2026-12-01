@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "brazil-pncp-tenders-scraper",
+  "title": "Brazil PNCP Public Tenders & Procurement Scraper",
+  "description": "Extract real-time Brazilian government tenders, bids (Pregão Eletrônico, Dispensa de Licitação, Inexigibilidade) from the official PNCP API with automatic sector classification, keyword filters, UF filtering, and opportunity scoring.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
