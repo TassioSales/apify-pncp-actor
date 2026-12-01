@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Public Tenders Overview",
+      "transformation": {
+        "fields": [
+          "opportunity_score",
+          "uf",
+          "municipio",
+          "primary_category",
+          "modalidade",
+          "valor_brl",
+          "orgao",
+          "objeto",
+          "data_publicacao",
+          "data_fim_proposta",
+          "link"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "opportunity_score": { "label": "Score", "format": "number" },
+          "uf": { "label": "UF", "format": "text" },
+          "municipio": { "label": "City", "format": "text" },
+          "primary_category": { "label": "Sector", "format": "text" },
+          "modalidade": { "label": "Modality", "format": "text" },
+          "valor_brl": { "label": "Est. Value (BRL)", "format": "number" },
+          "orgao": { "label": "Government Agency", "format": "text" },
+          "objeto": { "label": "Tender Description", "format": "text" },
+          "data_publicacao": { "label": "Published At", "format": "date" },
+          "data_fim_proposta": { "label": "Deadline", "format": "text" },
+          "link": { "label": "Official Link", "format": "link" }
+        }
+      }
+    }
+  }
+}
