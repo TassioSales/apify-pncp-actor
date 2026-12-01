@@ -1,7 +1,7 @@
 {
-  "actorSpecification": 1,
+  "actorOutputSchemaVersion": 1,
+  "title": "Brazil PNCP Public Tenders Output",
   "type": "object",
-  "schemaVersion": 1,
   "properties": {
     "overview": {
       "type": "string",
