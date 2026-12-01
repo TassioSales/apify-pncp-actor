@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Public Tenders Overview",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
